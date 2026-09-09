@@ -18,8 +18,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-username/Hevy-Trainer"
-Repository = "https://github.com/your-username/Hevy-Trainer.git"
+Homepage = "https://github.com/malikmobeen12/Hevy-MCP-Server"
+Repository = "https://github.com/malikmobeen12/Hevy-MCP-Server.git"
 
 [build-system]
 requires = ["hatchling"]

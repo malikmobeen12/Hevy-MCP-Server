@@ -21,8 +21,8 @@ Instead of guessing what you lifted last week or trying to manually explain your
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/Hevy-Trainer.git
-   cd Hevy-Trainer
+   git clone https://github.com/malikmobeen12/Hevy-MCP-Server.git
+   cd Hevy-MCP-Server
    ```
 
 2. **Install the dependencies:**
